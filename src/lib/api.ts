@@ -1,5 +1,6 @@
 import axios from 'axios';
 
+// Axios sends HTTP requests.
 export const api = axios.create({
     baseURL: import.meta.env.VITE_API_URL,
     headers: {
